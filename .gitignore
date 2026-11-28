@@ -1,0 +1,11 @@
+.env
+.venv/
+config.json
+contacts.json
+memory.json
+latency_log.csv
+build/
+dist/
+installer_output/
+__pycache__/
+*.spec
