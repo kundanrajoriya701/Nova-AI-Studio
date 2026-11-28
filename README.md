@@ -37,3 +37,17 @@ python -m venv .venv
 .venv\Scripts\activate
 pip install groq edge-tts python-dotenv
 python web_nova.py
+
+🧰 Tech Stack
+Backend: Python, Local HTTP Server, Windows PowerShell & WinRT APIs
+
+AI & Voice: Groq API (LLM Streaming, Whisper STT, Vision), Edge-TTS
+
+3D & Frontend: Three.js, @pixiv/three-vrm, HTML5, CSS3, JavaScript (ES6+), PDF.js
+
+Packaging: PyInstaller, Inno Setup
+
+👤 Author
+Kundan Rajoriya
+
+Built as a standalone Windows 3D AI desktop assistant.
